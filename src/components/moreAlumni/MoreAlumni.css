@@ -1,0 +1,236 @@
+.STOframeParent {
+    margin-bottom: 30px;
+  width: 100%;
+  height: 1164px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-size: 16px;
+  color: #8d8d8d;
+  font-family: Inter;
+}
+
+.STOkhayliloAdimasPutraSurosoParent {
+  position: absolute;
+  top: 144px;
+  left: 90px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #213688;
+  box-sizing: border-box;
+  width: 357px;
+  height: 482px;
+  overflow: hidden;
+}
+
+.STOkhayliloAdimasPutra {
+  position: absolute;
+  top: 168px;
+  left: 0px;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  color: #6b6b6b;
+  align-items: center;
+  justify-content: center;
+  width: 357px;
+  height: 30px;
+}
+
+.STOuiDesignerAt {
+  position: absolute;
+  top: 198px;
+  left: 0px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 357px;
+  height: 30px;
+}
+
+.STOuntitledDesign1 {
+  position: absolute;
+  top: 25px;
+  left: 111px;
+  width: 134px;
+  height: 134px;
+  object-fit: cover;
+}
+
+.STOfabioNicholasKhoParent {
+  position: absolute;
+  top: 680px;
+  left: 90px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #213688;
+  box-sizing: border-box;
+  width: 357px;
+  height: 482px;
+  overflow: hidden;
+}
+
+.STOframeChild {
+  position: absolute;
+  top: 22px;
+  left: 112px;
+  border-radius: 200px;
+  width: 134px;
+  height: 134px;
+  object-fit: cover;
+}
+
+.STOdanielMatthewKarmantoParent {
+  position: absolute;
+  top: 680px;
+  left: 541px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #213688;
+  box-sizing: border-box;
+  width: 357px;
+  height: 482px;
+  overflow: hidden;
+}
+
+.STOorleanWesleyParent {
+  position: absolute;
+  top: 680px;
+  left: 992px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #213688;
+  box-sizing: border-box;
+  width: 357px;
+  height: 482px;
+  overflow: hidden;
+}
+
+.STOorleanWesleyIs {
+  position: absolute;
+  top: 332px;
+  left: 32px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  text-align: justify;
+  align-items: center;
+  width: 292px;
+  height: 30px;
+}
+
+.STOtroyAlexiusParent {
+  position: absolute;
+  top: 144px;
+  left: 541px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #213688;
+  box-sizing: border-box;
+  width: 357px;
+  height: 482px;
+  overflow: hidden;
+}
+
+.STOuntitledDesign11 {
+  position: absolute;
+  top: 24px;
+  left: 109px;
+  width: 134px;
+  height: 134px;
+  object-fit: cover;
+}
+
+.STOtroyAlexiusIs {
+  position: absolute;
+  top: 314px;
+  left: 33px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  text-align: justify;
+  align-items: center;
+  width: 292px;
+  height: 30px;
+}
+
+.STOaureliusDonovanParent {
+  position: absolute;
+  top: 144px;
+  left: 992px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #233789;
+  box-sizing: border-box;
+  width: 357px;
+  height: 482px;
+  overflow: hidden;
+}
+
+.STOaureliusDonovan {
+  position: absolute;
+  top: 167px;
+  left: 0px;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  color: #6b6b6b;
+  align-items: center;
+  justify-content: center;
+  width: 357px;
+  height: 30px;
+}
+
+.STOdataScientistAt {
+  position: absolute;
+  top: 197px;
+  left: 0px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 357px;
+  height: 30px;
+}
+
+.STOuntitledDesign21 {
+  position: absolute;
+  top: 22px;
+  left: 109px;
+  width: 138px;
+  height: 138px;
+  object-fit: cover;
+}
+
+.STOaureliusDonovanIs {
+  position: absolute;
+  top: 329px;
+  left: 32px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  text-align: justify;
+  align-items: center;
+  width: 292px;
+  height: 30px;
+}
+
+.STOalumniStory {
+  position: absolute;
+  top: 48px;
+  left: 522px;
+  font-size: 64px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  color: #000;
+  align-items: center;
+  justify-content: center;
+  width: 396px;
+  height: 38px;
+}

@@ -103,6 +103,9 @@ import Transportation from './components/Transportation/Transportation';
 //Register
 import Register from './components/Register/Register';
 
+//Alumni
+import MoreAlumni from './components/moreAlumni/MoreAlumni';
+
 const App = () => {
   return (
     <Router>
@@ -124,6 +127,19 @@ const App = () => {
                 <Partner />
                 <Reels />
                 <Location />
+                <Footer />
+              </>
+            }
+          />
+
+          {/* More Alumni */}
+          <Route
+            path="/MoreAlumni"
+            element={
+              <>
+                <NavBar />
+                <Banner />
+                <MoreAlumni />
                 <Footer />
               </>
             }

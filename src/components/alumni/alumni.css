@@ -1,18 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap");
-
-/* RESET */
-body {
-  margin: 0;
-  line-height: normal;
-  font-family: Inter, sans-serif;
-}
-
-/* ===============================
-   ALUMNI TESTIMONY SECTION
-================================ */
-
-.alumniTestimonyParent {
+.ALUsguAlumniParent {
   width: 100%;
   height: 934px;
   position: relative;
@@ -20,9 +6,10 @@ body {
   text-align: left;
   font-size: 64px;
   color: #000;
+  font-family: Inter;
 }
 
-.alumniTestimony {
+.ALUsguAlumni {
   position: absolute;
   top: 63px;
   left: 42px;
@@ -34,149 +21,195 @@ body {
   height: 30px;
 }
 
-/* ===============================
-   BLUE BACKGROUND
-================================ */
-
-.frameParentNI {
+.ALUframeParent {
   position: absolute;
   top: 165px;
-  left: 0;
-  width: 100%;
-  height: 769px;
+  left: 0px;
   background-color: #029df1;
+  width: 1437px;
+  height: 769px;
+  overflow: hidden;
   text-align: center;
   font-size: 16px;
   color: #8d8d8d;
 }
 
-/* ===============================
-   CARD STYLE
-================================ */
-
-.khayliloAdimasPutraSurosoParent,
-.troyAlexiusParent,
-.aureliusDonovanParent {
+.ALUkhayliloAdimasPutraSurosoParent {
   position: absolute;
   top: 144px;
-  width: 357px;
-  height: 482px;
+  left: 90px;
   border-radius: 20px;
   background-color: #fff;
   border: 1px solid #213688;
   box-sizing: border-box;
+  width: 357px;
+  height: 482px;
   overflow: hidden;
 }
 
-/* Card positions */
-.khayliloAdimasPutraSurosoParent {
-  left: 90px;
-}
-
-.troyAlexiusParent {
-  left: 541px;
-}
-
-.aureliusDonovanParent {
-  left: 992px;
-}
-
-/* ===============================
-   TEXT
-================================ */
-
-.khayliloAdimasPutra,
-.aureliusDonovan {
+.ALUkhayliloAdimasPutra {
   position: absolute;
   top: 168px;
-  width: 100%;
+  left: 0px;
   font-size: 24px;
-  color: #6b6b6b;
   letter-spacing: -0.02em;
   line-height: 120%;
   display: flex;
+  color: #6b6b6b;
   align-items: center;
   justify-content: center;
+  width: 357px;
+  height: 30px;
 }
 
-.uiDesignerAt,
-.dataScientistAt {
+.ALUuiDesignerAt {
   position: absolute;
   top: 198px;
-  width: 100%;
+  left: 0px;
   letter-spacing: -0.02em;
   line-height: 120%;
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 357px;
+  height: 30px;
 }
 
-.theBestUniversity {
+.ALUkhayliloAdimasPutra2 {
   position: absolute;
-  top: 291px;
-  width: 100%;
+  top: 332px;
+  left: 32px;
   letter-spacing: -0.02em;
   line-height: 120%;
   display: flex;
+  text-align: justify;
   align-items: center;
-  justify-content: center;
+  width: 292px;
+  height: 30px;
 }
 
-/* ===============================
-   IMAGES
-================================ */
-
-.untitledDesign1,
-.untitledDesign11,
-.untitledDesign21 {
+.ALUuntitledDesign1 {
   position: absolute;
   top: 25px;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 111px;
   width: 134px;
   height: 134px;
   object-fit: cover;
 }
 
-/* ===============================
-   BUTTON
-================================ */
-
-.buttonNI,
-.button3NI {
+.ALUtroyAlexiusParent {
   position: absolute;
-  bottom: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  height: 48px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: Roboto, sans-serif;
-}
-
-.contentNI {
-  border-radius: 100px;
-  background-color: #6750a4;
+  top: 144px;
+  left: 541px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #213688;
+  box-sizing: border-box;
+  width: 357px;
+  height: 482px;
   overflow: hidden;
 }
 
-.stateLayerNI {
+.ALUuntitledDesign11 {
+  position: absolute;
+  top: 24px;
+  left: 109px;
+  width: 134px;
+  height: 134px;
+  object-fit: cover;
+}
+
+.ALUtroyAlexiusIs {
+  position: absolute;
+  top: 314px;
+  left: 33px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  text-align: justify;
+  align-items: center;
+  width: 292px;
+  height: 30px;
+}
+
+.ALUaureliusDonovanParent {
+  position: absolute;
+  top: 144px;
+  left: 992px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #233789;
+  box-sizing: border-box;
+  width: 357px;
+  height: 482px;
+  overflow: hidden;
+}
+
+.ALUaureliusDonovan {
+  position: absolute;
+  top: 167px;
+  left: 0px;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  color: #6b6b6b;
+  align-items: center;
+  justify-content: center;
+  width: 357px;
+  height: 30px;
+}
+
+.ALUdataScientistAt {
+  position: absolute;
+  top: 197px;
+  left: 0px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px 16px;
-  gap: 8px;
+  width: 357px;
+  height: 30px;
 }
 
-.iconNI {
-  width: 20px;
-  height: 20px;
+.ALUuntitledDesign21 {
+  position: absolute;
+  top: 22px;
+  left: 109px;
+  width: 138px;
+  height: 138px;
+  object-fit: cover;
 }
 
-.labelNI {
+.ALUaureliusDonovanIs {
+  position: absolute;
+  top: 329px;
+  left: 32px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  text-align: justify;
+  align-items: center;
+  width: 292px;
+  height: 30px;
+}
+
+.ALUviewMore {
+  position: absolute;
+  top: 644px;
+  left: 524px;
+  font-size: 36px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
   color: #fff;
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 20px;
+  align-items: center;
+  justify-content: center;
+  width: 385px;
+  height: 125px;
+}
+.ALUviewMore {
+  text-decoration: none;
+  cursor: pointer;
 }

@@ -74,3 +74,7 @@ body {
 .navItem:hover {
   opacity: 0.7;
 }
+
+.navItem {
+  text-decoration: none;
+}

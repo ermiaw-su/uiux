@@ -1,78 +1,62 @@
 import React from "react";
-import "./alumni.css"; // atau index.css
+import { Link } from "react-router-dom";
+import "./alumni.css";
 
 import lilo from "./lilo.png";
 import troy from "./troy.png";
 import nopan from "./nopan.png";
-import star from "./Icon.svg";
 
 const Alumni = () => {
   return (
-    <div className="alumniTestimonyParent">
-      <b className="alumniTestimony">ALUMNI TESTIMONY</b>
+    <div className="ALUsguAlumniParent">
+      <b className="ALUsguAlumni">SGU ALUMNI</b>
 
-      <div className="frameParentNI">
-        {/* Card 1 */}
-        <div className="khayliloAdimasPutraSurosoParent">
-          <img className="untitledDesign1" alt="" src={lilo}/>
+      <div className="ALUframeParent">
+        {/* CARD 1 */}
+        <div className="ALUkhayliloAdimasPutraSurosoParent">
+          <img className="ALUuntitledDesign1" alt="" src={lilo} />
 
-          <b className="khayliloAdimasPutra">
+          <b className="ALUkhayliloAdimasPutra">
             Khaylilo Adimas Putra Suroso
           </b>
-          <b className="uiDesignerAt">UI Designer at TokoPedia</b>
 
-          <b className="theBestUniversity">
-            “The best university in the world”
+          <b className="ALUuiDesignerAt">UI Designer at Tokopedia</b>
+
+          <b className="ALUkhayliloAdimasPutra2">
+            Khaylilo Adimas Putra Suroso is one of SGU's alumni who graduated in the fields of Information Technology, Artificial Intelligence, and Data Science. Currently, Khaylilo works at Tokopedia as a User Interface Designer (UI Designer). Khaylilo also has experience at several companies thanks to the internships he did during his studies at SGU.
           </b>
-
-          <div className="buttonNI">
-            <div className="contentNI">
-              <div className="stateLayerNI">
-                <div className="labelNI">More</div>
-              </div>
-            </div>
-          </div>
         </div>
 
-        {/* Card 2 */}
-        <div className="troyAlexiusParent">
-          <img className="untitledDesign11" alt="" src={troy}/>
+        {/* CARD 2 */}
+        <div className="ALUtroyAlexiusParent">
+          <img className="ALUuntitledDesign11" alt="" src={troy} />
 
-          <b className="khayliloAdimasPutra">Troy Alexius</b>
-          <b className="uiDesignerAt">Cyber Security at Pentagon</b>
+          <b className="ALUkhayliloAdimasPutra">Troy Alexius</b>
 
-          <b className="theBestUniversity">
-            “The best university in the world”
+          <b className="ALUuiDesignerAt">Cyber Security at Pentagon</b>
+
+          <b className="ALUtroyAlexiusIs">
+            Troy Alexius is a graduate of SGU with a major in Information Technology Cybersecurity. He currently works for the United States Department of Defense. To achieve what he has accomplished, he gained a lot of experience during his internship while studying at SGU.
           </b>
-
-          <div className="buttonNI">
-            <div className="contentNI">
-              <div className="stateLayerNI">
-                <div className="labelNI">More</div>
-              </div>
-            </div>
-          </div>
         </div>
 
-        {/* Card 3 */}
-        <div className="aureliusDonovanParent">
-          <img className="untitledDesign21" alt="" src={nopan}/>
+        {/* CARD 3 */}
+        <div className="ALUaureliusDonovanParent">
+          <img className="ALUuntitledDesign21" alt="" src={nopan} />
 
-          <b className="aureliusDonovan">Aurelius Donovan</b>
-          <b className="dataScientistAt">Data Scientist at ONIC</b>
+          <b className="ALUaureliusDonovan">Aurelius Donovan</b>
 
-          <b className="theBestUniversity">
-            “The best university in the world”
+          <b className="ALUdataScientistAt">Data Scientist at ONIC</b>
+
+          <b className="ALUaureliusDonovanIs">
+            Aurelius Donovan is a data scientist at ONIC in the Mobile Legends division. Aurelius graduated from SGU with a degree in Information Technology, Artificial Intelligence, and Data Science. Before working at ONIC, Aurelius also worked at several companies and gained a lot of experience there thanks to his internship while studying at SGU.
           </b>
-
-          <div className="button3NI">
-            <div className="contentNI">
-              <div className="stateLayerNI">
-                <div className="labelNI">More</div>
-              </div>
-            </div>
-          </div>
         </div>
+
+        {/* VIEW MORE */}
+        <Link to="/MoreAlumni" className="ALUviewMore">
+          View More
+        </Link>
       </div>
     </div>
   );

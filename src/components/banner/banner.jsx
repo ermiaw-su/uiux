@@ -2,8 +2,8 @@ import React, { useState, useEffect } from "react";
 import "./banner.css";
 
 import banner1 from "./image 4.png";
-import banner2 from "./banner2.jpg";
-import banner3 from "./banner3.jpeg";
+import banner2 from "./banner4.png";
+import banner3 from "./banner5.png";
 
 const images = [banner1, banner2, banner3];
 
