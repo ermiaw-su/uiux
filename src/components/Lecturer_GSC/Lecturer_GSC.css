@@ -1,0 +1,245 @@
+/* ================= ROOT ================= */
+.ourLecturerParentLGSC {
+  width: 100%;
+  height: 2524px; /* mengikuti IT */
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-size: 64px;
+  color: #000;
+  font-family: Inter;
+}
+
+.ourLecturerLGSC {
+  position: absolute;
+  top: 38px;
+  left: 19px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1400px;
+  height: 30px;
+}
+
+/* ================= MAIN CONTAINER ================= */
+.frameParentLGSC {
+  position: absolute;
+  top: 144px;              /* mengikuti IT */
+  left: 37px;
+  border-radius: 50px;
+  background-color: #fff;
+  border: 1px solid #000;
+  box-sizing: border-box;
+  width: 1364px;
+  height: 2342px;          /* mengikuti IT */
+  overflow: hidden;
+  font-size: 24px;
+}
+
+/* ================= PROFILE IMAGES ================= */
+.frameChildLGSC {
+  position: absolute;
+  top: 30px;
+  left: 536px;
+  width: 288px;
+  height: 288px;
+  border-radius: 150px;
+  object-fit: cover;
+}
+
+.frameItemLGSC {
+  position: absolute;
+  top: 578px;
+  left: 184px;
+  width: 288px;
+  height: 288px;
+  border-radius: 150px;
+  object-fit: cover;
+}
+
+.frameInnerLGSC {
+  position: absolute;
+  top: 577px;
+  left: 884px;
+  width: 288px;
+  height: 288px;
+  border-radius: 150px;
+  object-fit: cover;
+}
+
+.frameIconLGSC {
+  position: absolute;
+  top: 1175px;   /* disamakan dengan IT */
+  left: 548px;
+  width: 268px;
+  height: 268px;
+  border-radius: 150px;
+  object-fit: cover;
+}
+
+/* ================= IMAGE STYLING (ACUAN IT) ================= */
+.frameChildLGSC,
+.frameItemLGSC,
+.frameInnerLGSC,
+.frameIconLGSC {
+  border: 4px solid #7789e2;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(119, 137, 226, 0.3);
+}
+
+/* ================= NAMES ================= */
+.drNilaKrisnawatiLGSC {
+  position: absolute;
+  top: 340px;
+  left: -20px;
+  width: 1400px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loinaLaloloKrinaLGSC {
+  position: absolute;
+  top: 889px;
+  left: -372px;
+  width: 1400px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deborahNauliSLGSC {
+  position: absolute;
+  top: 889px;
+  left: 328px;
+  width: 1400px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auliaPutriMeidinaLGSC {
+  position: absolute;
+  top: 1475px; /* disamakan dengan IT pattern */
+  left: 505px;
+  width: 371px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ================= ROLES ================= */
+.deanOfFacultyLGSC {
+  position: absolute;
+  top: 392px;
+  left: 411px;
+  width: 538px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  color: #838383;
+}
+
+.headOfGlobalLGSC {
+  position: absolute;
+  top: 919px; /* mengikuti IT */
+  left: 58px;
+  width: 538px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  color: #838383;
+}
+
+.seniorLecturerOfLGSC {
+  position: absolute;
+  top: 925px;
+  left: 770px;
+  width: 538px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  color: #838383;
+}
+
+.lecturerOfGlobalLGSC {
+  position: absolute;
+  top: 1537px; /* mengikuti IT */
+  left: 424px;
+  width: 538px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  color: #838383;
+}
+
+/* ================= BUTTONS ================= */
+.buttonLGSC {
+  position: absolute;
+  top: 455px;
+  left: 613px;
+  width: 138px;
+  height: 62px;
+  border-radius: 8px;
+  background-color: #7789e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #f5f5f5;
+}
+
+.button3LGSC {
+  position: absolute;
+  top: 972px;
+  left: 259px;
+  width: 138px;
+  height: 62px;
+  border-radius: 8px;
+  background-color: #7789e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #f5f5f5;
+}
+
+.button5LGSC {
+  position: absolute;
+  top: 972px;
+  left: 970px;
+  width: 138px;
+  height: 62px;
+  border-radius: 8px;
+  background-color: #7789e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #f5f5f5;
+}
+
+.button7LGSC {
+  position: absolute;
+  top: 1590px; /* mengikuti IT */
+  left: 613px;
+  width: 138px;
+  height: 62px;
+  border-radius: 8px;
+  background-color: #7789e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #f5f5f5;
+}
+
+.button2LGSC {
+  line-height: 100%;
+}

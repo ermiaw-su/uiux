@@ -1,0 +1,308 @@
+.ourLecturerParentLFT {
+  width: 100%;
+  height: 2524px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-size: 64px;
+  color: #000;
+  font-family: Inter;
+}
+
+.ourLecturerLFT {
+  position: absolute;
+  top: 38px;
+  left: 19px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1400px;
+  height: 30px;
+}
+
+/* ================= FRAME ================= */
+
+.frameParentLFT {
+  position: absolute;
+  top: 144px;
+  left: 37px;
+  border-radius: 50px;
+  background-color: #fff;
+  border: 1px solid #000;
+  box-sizing: border-box;
+  width: 1364px;
+  height: 2342px;
+  overflow: hidden;
+  font-size: 24px;
+}
+
+/* ================= IMAGES ================= */
+
+.frameChildLFT {
+  position: absolute;
+  top: 30px;
+  left: 536px;
+  border-radius: 150px;
+  width: 288px;
+  height: 288px;
+  object-fit: cover;
+}
+
+.frameItemLFT {
+  position: absolute;
+  top: 578px;
+  left: 184px;
+  border-radius: 150px;
+  width: 288px;
+  height: 288px;
+  object-fit: cover;
+}
+
+.frameInnerLFT {
+  position: absolute;
+  top: 577px;
+  left: 884px;
+  border-radius: 150px;
+  width: 288px;
+  height: 288px;
+  object-fit: cover;
+}
+
+.frameIconLFT {
+  position: absolute;
+  top: 1175px;
+  left: 548px;
+  border-radius: 150px;
+  width: 268px;
+  height: 268px;
+  object-fit: cover;
+}
+
+.frameChild2LFT {
+  position: absolute;
+  top: 1175px;
+  left: 60px;
+  border-radius: 150px;
+  width: 268px;
+  height: 268px;
+  object-fit: cover;
+}
+
+.frameChild3LFT {
+  position: absolute;
+  top: 1746px;
+  left: 60px;
+  border-radius: 150px;
+  width: 268px;
+  height: 268px;
+  object-fit: cover;
+}
+
+.frameChild5LFT {
+  position: absolute;
+  top: 1746px;
+  left: 548px;
+  border-radius: 150px;
+  width: 268px;
+  height: 268px;
+  object-fit: cover;
+}
+
+.frameChild6LFT {
+  position: absolute;
+  top: 1746px;
+  left: 1028px;
+  border-radius: 150px;
+  width: 268px;
+  height: 268px;
+  object-fit: cover;
+}
+
+.frameChild7LFT {
+  position: absolute;
+  top: 1175px;
+  left: 1028px;
+  border-radius: 150px;
+  width: 268px;
+  height: 268px;
+  object-fit: cover;
+}
+
+/* BORDER + SHADOW */
+.frameChildLFT,
+.frameItemLFT,
+.frameInnerLFT,
+.frameIconLFT,
+.frameChild2LFT,
+.frameChild3LFT,
+.frameChild5LFT,
+.frameChild6LFT,
+.frameChild7LFT {
+  border: 4px solid #7789e2;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(119, 137, 226, 0.3);
+}
+
+/* ================= TEXT ================= */
+
+.drMaulahikmahGalinium {
+  position: absolute;
+  top: 340px;
+  left: -20px;
+  width: 1400px;
+  display: flex;
+  justify-content: center;
+}
+
+.diplInfIEng {
+  position: absolute;
+  top: 889px;
+  left: -372px;
+  width: 1400px;
+  display: flex;
+  justify-content: center;
+}
+
+.josephAndreasSkom {
+  position: absolute;
+  top: 889px;
+  left: 328px;
+  width: 1400px;
+  display: flex;
+  justify-content: center;
+}
+
+.deanOfFaculty {
+  position: absolute;
+  top: 392px;
+  left: 411px;
+  width: 538px;
+  color: #838383;
+  display: flex;
+  justify-content: center;
+}
+
+/* ================= ROLES ================= */
+
+.headLFT {
+  position: absolute;
+  top: 919px;
+  left: 58px;
+  width: 538px;
+  color: #838383;
+  display: flex;
+  justify-content: center;
+}
+
+.deputyHeadLFT {
+  position: absolute;
+  top: 925px;
+  left: 770px;
+  width: 538px;
+  color: #838383;
+  display: flex;
+  justify-content: center;
+}
+
+.lecturerViceRectorLFT {
+  position: absolute;
+  top: 1537px;
+  left: -75px;
+  width: 538px;
+  color: #838383;
+  display: flex;
+  justify-content: center;
+}
+
+.lecturerLFT {
+  position: absolute;
+  top: 2105px;
+  left: -75px;
+  width: 538px;
+  color: #838383;
+  display: flex;
+  justify-content: center;
+}
+
+.lecturer2LFT {
+  position: absolute;
+  top: 2166px;
+  left: 422px;
+  width: 538px;
+  color: #838383;
+  display: flex;
+  justify-content: center;
+}
+
+.lecturer3LFT {
+  position: absolute;
+  top: 2105px;
+  left: 903px;
+  width: 538px;
+  color: #838383;
+  display: flex;
+  justify-content: center;
+}
+
+.lecturer4LFT {
+  position: absolute;
+  top: 1537px;
+  left: 413px;
+  width: 538px;
+  color: #838383;
+  display: flex;
+  justify-content: center;
+}
+
+.lecturer5LFT {
+  position: absolute;
+  top: 1537px;
+  left: 903px;
+  width: 538px;
+  color: #838383;
+  display: flex;
+  justify-content: center;
+}
+
+/* ================= BUTTONS ================= */
+
+.buttonLFT {
+  position: absolute;
+  top: 455px;
+  left: 613px;
+}
+
+.button3LFT { top: 972px; left: 259px; position: absolute; }
+.button5LFT { top: 972px; left: 970px; position: absolute; }
+.button7LFT { top: 1590px; left: 125px; position: absolute; }
+.button9LFT { top: 2158px; left: 125px; position: absolute; }
+.button11LFT { top: 2219px; left: 622px; position: absolute; }
+.button13LFT { top: 2158px; left: 1103px; position: absolute; }
+.button15LFT { top: 1590px; left: 613px; position: absolute; }
+.button17LFT { top: 1590px; left: 1108px; position: absolute; }
+
+.buttonLFT,
+.button3LFT,
+.button5LFT,
+.button7LFT,
+.button9LFT,
+.button11LFT,
+.button13LFT,
+.button15LFT,
+.button17LFT {
+  border-radius: 8px;
+  background-color: #7789e2;
+  width: 138px;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #f5f5f5;
+}
+
+.button2LFT {
+  line-height: 100%;
+}

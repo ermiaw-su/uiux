@@ -1,0 +1,200 @@
+.transportationParent {
+    margin-bottom: 30px;
+  	width: 100%;
+  	height: 1355px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: left;
+  	font-size: 64px;
+  	color: #000;
+  	font-family: Inter;
+}
+.transportation {
+  	position: absolute;
+  	top: 94px;
+  	left: 36px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 706px;
+  	height: 30px;
+}
+.frameParentTP {
+  	position: absolute;
+  	top: 200px;
+  	left: 36px;
+  	width: 1364px;
+  	height: 1155px;
+  	overflow: hidden;
+  	font-size: 20px;
+  	color: #32499c;
+}
+.image77Parent {
+  	position: absolute;
+  	top: 0px;
+  	left: 14px;
+  	border-radius: 20px;
+  	background-color: #fff;
+  	border: 1px solid #a3a3a3;
+  	box-sizing: border-box;
+  	width: 410px;
+  	height: 554px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.image77Icon {
+  	position: absolute;
+  	top: -7px;
+  	left: -5px;
+  	width: 421px;
+  	height: 266px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.lit2IconTP {
+  	position: absolute;
+  	top: 397px;
+  	left: 23px;
+  	width: 77px;
+  	height: 49px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.rp15k {
+  	position: absolute;
+  	top: 410px;
+  	left: 131px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	font-weight: 600;
+  	flex-shrink: 0;
+}
+.gojekGrabWrapper {
+  	position: absolute;
+  	top: 259px;
+  	left: 0px;
+  	background-color: #d7e0ff;
+  	width: 410px;
+  	height: 81px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+  	text-align: center;
+  	font-size: 24px;
+}
+.gojekGrab {
+  	position: absolute;
+  	top: 26px;
+  	left: 0px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	font-weight: 600;
+  	align-items: center;
+  	justify-content: center;
+  	width: 410px;
+}
+.contentTP {
+  	position: absolute;
+  	top: 490px;
+  	left: 155px;
+  	border-radius: 100px;
+  	background-color: #32499c;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	justify-content: center;
+  	flex-shrink: 0;
+  	font-size: 14px;
+  	color: #fff;
+  	font-family: Roboto;
+}
+.stateLayerTP {
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 10px 16px;
+}
+.labelTP {
+  	position: relative;
+  	letter-spacing: 0.1px;
+  	line-height: 20px;
+  	font-weight: 500;
+}
+.image77Group {
+  	position: absolute;
+  	top: 601px;
+  	left: 940px;
+  	border-radius: 20px;
+  	background-color: #fff;
+  	border: 1px solid #a3a3a3;
+  	box-sizing: border-box;
+  	width: 410px;
+  	height: 554px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.image77Container {
+  	position: absolute;
+  	top: 601px;
+  	left: 471px;
+  	border-radius: 20px;
+  	background-color: #fff;
+  	border: 1px solid #a3a3a3;
+  	box-sizing: border-box;
+  	width: 410px;
+  	height: 554px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.frameDivTP {
+  	position: absolute;
+  	top: 601px;
+  	left: 14px;
+  	border-radius: 20px;
+  	background-color: #fff;
+  	border: 1px solid #a3a3a3;
+  	box-sizing: border-box;
+  	width: 410px;
+  	height: 554px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.image77Parent2 {
+  	position: absolute;
+  	top: -7px;
+  	left: 940px;
+  	border-radius: 20px;
+  	background-color: #fff;
+  	border: 1px solid #a3a3a3;
+  	box-sizing: border-box;
+  	width: 410px;
+  	height: 554px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.rp90k {
+  	position: absolute;
+  	top: 410px;
+  	left: 131px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	font-weight: 600;
+  	white-space: pre-wrap;
+  	flex-shrink: 0;
+}
+.image77Parent3 {
+  	position: absolute;
+  	top: 0px;
+  	left: 476px;
+  	border-radius: 20px;
+  	background-color: #fff;
+  	border: 1px solid #a3a3a3;
+  	box-sizing: border-box;
+  	width: 410px;
+  	height: 554px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+

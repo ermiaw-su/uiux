@@ -1,0 +1,31 @@
+.whySguParent {
+  	width: 100%;
+  	height: 789px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: center;
+  	font-size: 64px;
+  	color: #000;
+  	font-family: Inter;
+}
+.whySgu {
+  	position: absolute;
+  	top: 38px;
+  	left: 19px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+}
+.image75Icon {
+    margin-top: 30px;
+  	position: absolute;
+  	top: 144px;
+  	left: 37px;
+  	width: 1364px;
+  	height: 607px;
+  	object-fit: cover;
+}

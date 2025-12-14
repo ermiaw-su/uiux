@@ -1,0 +1,220 @@
+.ourLecturerParentLHTM {
+    margin-bottom: 30px;
+  width: 100%;
+  height: 1410px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-size: 64px;
+  color: #000;
+  font-family: Inter;
+}
+
+.ourLecturerLHTM {
+  position: absolute;
+  top: 38px;
+  left: 19px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1400px;
+  height: 30px;
+}
+
+.frameParentLHTM {
+  position: absolute;
+  top: 200px;
+  left: 44px;
+  border-radius: 50px;
+  background-color: #fff;
+  border: 1px solid #000;
+  box-sizing: border-box;
+  width: 1349px;
+  height: 1210px;
+  overflow: hidden;
+  font-size: 24px;
+}
+
+/* =======================
+   IMAGE STYLES
+======================= */
+
+.frameChildLHTM {
+  position: absolute;
+  top: 30px;
+  left: 536px;
+  border-radius: 150px;
+  width: 288px;
+  height: 288px;
+  object-fit: cover;
+}
+
+.frameItemLHTM {
+  position: absolute;
+  top: 578px;
+  left: 184px;
+  border-radius: 150px;
+  width: 288px;
+  height: 288px;
+  object-fit: cover;
+}
+
+.frameInnerLHTM {
+  position: absolute;
+  top: 577px;
+  left: 884px;
+  border-radius: 150px;
+  width: 288px;
+  height: 288px;
+  object-fit: cover;
+}
+
+/* BORDER + SHADOW (yang kamu minta) */
+.frameChildLHTM,
+.frameItemLHTM,
+.frameInnerLHTM,
+.frameIconLHTM,
+.frameChild2LHTM,
+.frameChild3LHTM,
+.frameChild5LHTM,
+.frameChild6LHTM,
+.frameChild7LHTM {
+  border: 4px solid #7789e2;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(119, 137, 226, 0.3);
+}
+
+/* =======================
+   TEXT
+======================= */
+
+.drNilaKrisnawatiLHTM {
+  position: absolute;
+  top: 340px;
+  left: -20px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1400px;
+  height: 30px;
+}
+
+.robertLaAreLHTM {
+  position: absolute;
+  top: 889px;
+  left: -372px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1400px;
+  height: 30px;
+}
+
+.rashidAlganiSugiriLHTM {
+  position: absolute;
+  top: 889px;
+  left: 328px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1400px;
+  height: 30px;
+}
+
+.deanOfFacultyLHTM {
+  position: absolute;
+  top: 392px;
+  left: 411px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  color: #838383;
+  align-items: center;
+  justify-content: center;
+  width: 538px;
+  height: 30px;
+}
+
+/* =======================
+   BUTTONS
+======================= */
+
+.buttonLHTM,
+.button3LHTM,
+.button5LHTM {
+  border-radius: 8px;
+  background-color: #7789e2;
+  width: 138px;
+  height: 62px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  box-sizing: border-box;
+  text-align: left;
+  font-size: 16px;
+  color: #f5f5f5;
+}
+
+.buttonLHTM {
+  position: absolute;
+  top: 455px;
+  left: 613px;
+}
+
+.button3LHTM {
+  position: absolute;
+  top: 972px;
+  left: 259px;
+}
+
+.button5LHTM {
+  position: absolute;
+  top: 972px;
+  left: 970px;
+}
+
+.button2LHTM {
+  line-height: 100%;
+}
+
+/* =======================
+   ROLE LABELS
+======================= */
+
+.headLHTM {
+  position: absolute;
+  top: 919px;
+  left: 58px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  color: #838383;
+  align-items: center;
+  justify-content: center;
+  width: 538px;
+  height: 30px;
+}
+
+.facultyMemberLHTM {
+  position: absolute;
+  top: 925px;
+  left: 770px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  color: #838383;
+  align-items: center;
+  justify-content: center;
+  width: 538px;
+  height: 30px;
+}

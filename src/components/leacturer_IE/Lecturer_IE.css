@@ -1,0 +1,596 @@
+.ourLecturerParentLIE {
+  	width: 100%;
+  	height: 2524px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: center;
+  	font-size: 64px;
+  	color: #000;
+  	font-family: Inter;
+}
+
+.ourLecturerLIE {
+  	position: absolute;
+  	top: 38px;
+  	left: 19px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+}
+
+.frameParentLIE {
+  	position: absolute;
+  	top: 139px;
+  	left: 37px;
+  	border-radius: 50px;
+  	background-color: #fff;
+  	border: 1px solid #000;
+  	box-sizing: border-box;
+  	width: 1364px;
+  	height: 2342px;
+  	overflow: hidden;
+  	font-size: 24px;
+}
+
+.frameChildLIE {
+  	position: absolute;
+  	top: 30px;
+  	left: 536px;
+  	border-radius: 150px;
+  	width: 288px;
+  	height: 288px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+
+.frameItemLIE {
+  	position: absolute;
+  	top: 578px;
+  	left: 184px;
+  	border-radius: 150px;
+  	width: 288px;
+  	height: 288px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+
+.frameInnerLIE {
+  	position: absolute;
+  	top: 577px;
+  	left: 884px;
+  	border-radius: 150px;
+  	width: 288px;
+  	height: 288px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+
+.drMaulahikmahGalinium {
+  	position: absolute;
+  	top: 340px;
+  	left: -20px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.drEngAditya {
+  	position: absolute;
+  	top: 889px;
+  	left: -372px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.irTriartiSaraswati {
+  	position: absolute;
+  	top: 889px;
+  	left: 328px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.deanOfFaculty {
+  	position: absolute;
+  	top: 392px;
+  	left: 411px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.buttonLIE {
+  	position: absolute;
+  	top: 455px;
+  	left: 613px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.button2LIE {
+  	position: relative;
+  	line-height: 100%;
+}
+
+.button3LIE {
+  	position: absolute;
+  	top: 972px;
+  	left: 259px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.button5LIE {
+  	position: absolute;
+  	top: 972px;
+  	left: 970px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.headLIE {
+  	position: absolute;
+  	top: 919px;
+  	left: 58px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.lecturerLIE {
+  	position: absolute;
+  	top: 1537px;
+  	left: -75px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.lecturer2LIE {
+  	position: absolute;
+  	top: 2105px;
+  	left: -75px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.lecturer3LIE {
+  	position: absolute;
+  	top: 2111px;
+  	left: 413px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.lecturer4LIE {
+  	position: absolute;
+  	top: 2105px;
+  	left: 903px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.lecturer5LIE {
+  	position: absolute;
+  	top: 1537px;
+  	left: 413px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.lecturer6LIE {
+  	position: absolute;
+  	top: 1537px;
+  	left: 903px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.deputyHead {
+  	position: absolute;
+  	top: 925px;
+  	left: 770px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.frameIconLIE {
+  	position: absolute;
+  	top: 1175px;
+  	left: 548px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+
+.frameChild2LIE {
+  	position: absolute;
+  	top: 1175px;
+  	left: 60px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+
+.frameChild3LIE {
+  	position: absolute;
+  	top: 1746px;
+  	left: 60px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+
+.frameChild5LIE {
+  	position: absolute;
+  	top: 1746px;
+  	left: 548px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+
+.frameChild6LIE {
+  	position: absolute;
+  	top: 1746px;
+  	left: 1028px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+
+.frameChild7LIE {
+  	position: absolute;
+  	top: 1175px;
+  	left: 1028px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+
+.assocProfDr {
+  	position: absolute;
+  	top: 1475px;
+  	left: 8px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.ivanKurniawanSt {
+  	position: absolute;
+  	top: 2052px;
+  	left: 8px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.leonardRusliPhd {
+  	position: absolute;
+  	top: 2052px;
+  	left: 985px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.drYunitaUmniyati {
+  	position: absolute;
+  	top: 2037px;
+  	left: 491px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.drEkaBudiarto {
+  	position: absolute;
+  	top: 1475px;
+  	left: 985px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.gunawanZuardiMt {
+  	position: absolute;
+  	top: 1475px;
+  	left: 505px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+
+.button7LIE {
+  	position: absolute;
+  	top: 1590px;
+  	left: 125px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.button9LIE {
+  	position: absolute;
+  	top: 2158px;
+  	left: 125px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.button11LIE {
+  	position: absolute;
+  	top: 2158px;
+  	left: 622px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.button13LIE {
+  	position: absolute;
+  	top: 2158px;
+  	left: 1103px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.button15LIE {
+  	position: absolute;
+  	top: 1590px;
+  	left: 613px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.button17LIE {
+  	position: absolute;
+  	top: 1590px;
+  	left: 1108px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.frameChildLIE,
+.frameItemLIE,
+.frameInnerLIE,
+.frameIconLIE,
+.frameChild2LIE,
+.frameChild3LIE,
+.frameChild5LIE,
+.frameChild6LIE,
+.frameChild7LIE {
+  border: 4px solid #7789e2;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(119, 137, 226, 0.3);
+}

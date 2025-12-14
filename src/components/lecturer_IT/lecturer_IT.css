@@ -1,0 +1,557 @@
+.ourLecturerParentIT {
+  	width: 100%;
+  	height: 2524px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: center;
+  	font-size: 64px;
+  	color: #000;
+  	font-family: Inter;
+}
+.ourLecturerIT {
+  	position: absolute;
+  	top: 38px;
+  	left: 19px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+}
+.frameParentIT {
+  	position: absolute;
+  	top: 144px;
+  	left: 37px;
+  	border-radius: 50px;
+  	background-color: #fff;
+  	border: 1px solid #000;
+  	box-sizing: border-box;
+  	width: 1364px;
+  	height: 2342px;
+  	overflow: hidden;
+  	font-size: 24px;
+}
+.frameChildIT {
+  	position: absolute;
+  	top: 30px;
+  	left: 536px;
+  	border-radius: 150px;
+  	width: 288px;
+  	height: 288px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameItemIT {
+  	position: absolute;
+  	top: 578px;
+  	left: 184px;
+  	border-radius: 150px;
+  	width: 288px;
+  	height: 288px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameInnerIT {
+  	position: absolute;
+  	top: 577px;
+  	left: 884px;
+  	border-radius: 150px;
+  	width: 288px;
+  	height: 288px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.drMaulahikmahGalinium {
+  	position: absolute;
+  	top: 340px;
+  	left: -20px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.diplInfIEng {
+  	position: absolute;
+  	top: 889px;
+  	left: -372px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.josephAndreasSkom {
+  	position: absolute;
+  	top: 889px;
+  	left: 328px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.deanOfFaculty {
+  	position: absolute;
+  	top: 392px;
+  	left: 411px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.buttonIT {
+  	position: absolute;
+  	top: 455px;
+  	left: 613px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button2IT {
+  	position: relative;
+  	line-height: 100%;
+}
+.button3IT {
+  	position: absolute;
+  	top: 972px;
+  	left: 259px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button5IT {
+  	position: absolute;
+  	top: 972px;
+  	left: 970px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.head {
+  	position: absolute;
+  	top: 919px;
+  	left: 58px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturerViceRector {
+  	position: absolute;
+  	top: 1537px;
+  	left: -75px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturerIT {
+  	position: absolute;
+  	top: 2105px;
+  	left: -75px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturer2IT {
+  	position: absolute;
+  	top: 2166px;
+  	left: 422px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturer3IT {
+  	position: absolute;
+  	top: 2105px;
+  	left: 903px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturer4IT {
+  	position: absolute;
+  	top: 1537px;
+  	left: 413px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturer5IT {
+  	position: absolute;
+  	top: 1537px;
+  	left: 903px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.deputyHead {
+  	position: absolute;
+  	top: 925px;
+  	left: 770px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.frameIconIT {
+  	position: absolute;
+  	top: 1175px;
+  	left: 548px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameChild2IT {
+  	position: absolute;
+  	top: 1175px;
+  	left: 60px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameChild3IT {
+  	position: absolute;
+  	top: 1746px;
+  	left: 60px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameChild5IT {
+  	position: absolute;
+  	top: 1746px;
+  	left: 548px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameChild6IT {
+  	position: absolute;
+  	top: 1746px;
+  	left: 1028px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameChild7IT {
+  	position: absolute;
+  	top: 1175px;
+  	left: 1028px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.associateProfessorJames {
+  	position: absolute;
+  	top: 1475px;
+  	left: 8px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.drIrMohammad {
+  	position: absolute;
+  	top: 2052px;
+  	left: 8px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.drIrHeru {
+  	position: absolute;
+  	top: 2052px;
+  	left: 985px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.drIrCharles {
+  	position: absolute;
+  	top: 2082px;
+  	left: 505px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.drEkaBudiarto {
+  	position: absolute;
+  	top: 1475px;
+  	left: 985px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.kalpinErlanggaSilaen {
+  	position: absolute;
+  	top: 1475px;
+  	left: 505px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.button7IT {
+  	position: absolute;
+  	top: 1590px;
+  	left: 125px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button9IT {
+  	position: absolute;
+  	top: 2158px;
+  	left: 125px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button11IT {
+  	position: absolute;
+  	top: 2219px;
+  	left: 622px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button13IT {
+  	position: absolute;
+  	top: 2158px;
+  	left: 1103px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button15IT {
+  	position: absolute;
+  	top: 1590px;
+  	left: 613px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button17IT {
+  	position: absolute;
+  	top: 1590px;
+  	left: 1108px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.frameChildIT,
+.frameItemIT,
+.frameInnerIT,
+.frameIconIT,
+.frameChild2IT,
+.frameChild3IT,
+.frameChild5IT,
+.frameChild6IT,
+.frameChild7IT {
+  border: 4px solid #7789e2;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(119, 137, 226, 0.3);
+}

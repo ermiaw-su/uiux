@@ -1,0 +1,144 @@
+.frameParentEvent {
+	margin-left: 30px;
+  margin-bottom: 30px;
+  width: 100%;
+  height: 1155px;
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+  font-size: 20px;
+  color: #32499c;
+  font-family: Inter;
+}
+
+/* ================= CARD BASE ================= */
+.image77ParentEvent,
+.image77GroupEvent,
+.image77ContainerEvent,
+.indodaxGoesToCampus20252ParentEvent,
+.indodaxGoesToCampus20252GroupEvent,
+.indodaxGoesToCampus20252ContainerEvent {
+  position: absolute;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #a3a3a3;
+  box-sizing: border-box;
+  width: 410px;
+  height: 554px;
+  overflow: hidden;
+}
+
+/* POSITIONS */
+.image77ParentEvent { top: 0; left: 14px; }
+.image77GroupEvent { top: 601px; left: 14px; }
+.image77ContainerEvent { top: 0; left: 477px; }
+.indodaxGoesToCampus20252ParentEvent { top: 0; left: 940px; }
+.indodaxGoesToCampus20252GroupEvent { top: 601px; left: 477px; }
+.indodaxGoesToCampus20252ContainerEvent { top: 601px; left: 940px; }
+
+/* ================= IMAGES ================= */
+.image77IconEvent {
+  position: absolute;
+  top: -7px;
+  left: -5px;
+  width: 421px;
+  height: 266px;
+  object-fit: cover;
+}
+
+.image77Icon2Event {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 414px;
+  height: 259px;
+  object-fit: cover;
+}
+
+.image83IconEvent,
+.image82IconEvent,
+.image84IconEvent,
+.image87IconEvent {
+  position: absolute;
+  left: 0;
+  width: 410px;
+  object-fit: cover;
+}
+
+.image83IconEvent { top: -45px; height: 305px; }
+.image82IconEvent { top: -109px; height: 368px; }
+.image84IconEvent { top: 0; height: 259px; }
+.image87IconEvent { top: -145px; height: 405px; }
+
+/* ================= ICONS ================= */
+.indodaxGoesToCampus20252Event {
+  position: absolute;
+  top: 359px;
+  left: 26px;
+  width: 25px;
+  height: 36px;
+}
+
+.lit2IconEvent {
+  position: absolute;
+  top: 428px;
+  left: 21px;
+  width: 34px;
+  height: 28px;
+}
+
+.lit3IconEvent {
+  position: absolute;
+  top: 489px;
+  left: 21px;
+  width: 34px;
+  height: 34px;
+}
+
+/* ================= TEXT INFO ================= */
+.december2025Event,
+.july2025Event {
+  position: absolute;
+  top: 430px;
+  left: 84px;
+  font-weight: 600;
+}
+
+.wibEvent,
+.wib5Event {
+  position: absolute;
+  top: 494px;
+  left: 84px;
+  font-weight: 600;
+}
+
+.sguRoom313Event,
+.sguRoom3135Event {
+  position: absolute;
+  top: 365px;
+  left: 84px;
+  font-weight: 600;
+}
+
+/* ================= TITLE BOX ================= */
+.buildingFutureReadySkillsFWrapperEvent,
+.futureJobsAndRolesDrivenBWrapperEvent {
+  position: absolute;
+  top: 259px;
+  left: 0;
+  width: 410px;
+  height: 81px;
+  background-color: #d7e0ff;
+}
+
+.buildingFutureReadySkillsEvent,
+.discoverHowArtificialEvent,
+.internshipsAndDoubleEvent,
+.futureJobsAndEvent,
+.buildingCrisisProofEvent {
+  position: absolute;
+  top: 17px;
+  left: 40px;
+  font-weight: 600;
+  line-height: 120%;
+}

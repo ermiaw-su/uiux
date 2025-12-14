@@ -1,0 +1,503 @@
+.ourLecturerParentHEV {
+	margin-bottom: 30px;
+  	width: 100%;
+  	height: 2524px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: center;
+  	font-size: 64px;
+  	color: #000;
+  	font-family: Inter;
+}
+.ourLecturerHEV {
+  	position: absolute;
+  	top: 38px;
+  	left: 19px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+}
+.frameParentHEV {
+  	position: absolute;
+  	top: 182px;
+  	left: 37px;
+  	border-radius: 50px;
+  	background-color: #fff;
+  	border: 1px solid #000;
+  	box-sizing: border-box;
+  	width: 1364px;
+  	height: 2342px;
+  	overflow: hidden;
+  	font-size: 24px;
+}
+.frameChildHEV {
+  	position: absolute;
+  	top: 30px;
+  	left: 536px;
+  	border-radius: 150px;
+  	width: 288px;
+  	height: 288px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameItemHEV {
+  	position: absolute;
+  	top: 578px;
+  	left: 184px;
+  	border-radius: 150px;
+  	width: 288px;
+  	height: 288px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameInnerHEV {
+  	position: absolute;
+  	top: 577px;
+  	left: 884px;
+  	border-radius: 150px;
+  	width: 288px;
+  	height: 288px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.drMaulahikmahGalinium {
+  	position: absolute;
+  	top: 340px;
+  	left: -20px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.drYunitaUmniyatiHEV {
+  	position: absolute;
+  	top: 889px;
+  	left: -372px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.eriksonFSinaga {
+  	position: absolute;
+  	top: 889px;
+  	left: 328px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1400px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.deanOfFaculty {
+  	position: absolute;
+  	top: 392px;
+  	left: 411px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.buttonHEV {
+  	position: absolute;
+  	top: 455px;
+  	left: 613px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button2HEV {
+  	position: relative;
+  	line-height: 100%;
+}
+.button3HEV {
+  	position: absolute;
+  	top: 972px;
+  	left: 259px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button5HEV {
+  	position: absolute;
+  	top: 972px;
+  	left: 970px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.head {
+  	position: absolute;
+  	top: 919px;
+  	left: 58px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturerViceRector {
+  	position: absolute;
+  	top: 1537px;
+  	left: -75px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturerHEV {
+  	position: absolute;
+  	top: 2105px;
+  	left: -75px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturer2HEV {
+  	position: absolute;
+  	top: 2111px;
+  	left: 413px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturer3HEV {
+  	position: absolute;
+  	top: 1537px;
+  	left: 413px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.lecturer4HEV {
+  	position: absolute;
+  	top: 1537px;
+  	left: 903px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.deputyHead {
+  	position: absolute;
+  	top: 925px;
+  	left: 770px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #838383;
+  	align-items: center;
+  	justify-content: center;
+  	width: 538px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.frameIconHEV {
+  	position: absolute;
+  	top: 1175px;
+  	left: 548px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameChild2HEV {
+  	position: absolute;
+  	top: 1175px;
+  	left: 60px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameChild3HEV {
+  	position: absolute;
+  	top: 1746px;
+  	left: 60px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameChild5HEV {
+  	position: absolute;
+  	top: 1746px;
+  	left: 548px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.frameChild6HEV {
+  	position: absolute;
+  	top: 1175px;
+  	left: 1028px;
+  	border-radius: 150px;
+  	width: 268px;
+  	height: 268px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.leonardRusliPhdHEV {
+  	position: absolute;
+  	top: 1475px;
+  	left: 8px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.denaHendrianaBsc {
+  	position: absolute;
+  	top: 2052px;
+  	left: 8px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.drIrHenry {
+  	position: absolute;
+  	top: 2037px;
+  	left: 491px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.drRusmanRusyadi {
+  	position: absolute;
+  	top: 1475px;
+  	left: 985px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.edwardBorisP {
+  	position: absolute;
+  	top: 1475px;
+  	left: 505px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 371px;
+  	height: 30px;
+  	flex-shrink: 0;
+}
+.button7HEV {
+  	position: absolute;
+  	top: 1590px;
+  	left: 125px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button9HEV {
+  	position: absolute;
+  	top: 2158px;
+  	left: 125px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button11HEV {
+  	position: absolute;
+  	top: 2158px;
+  	left: 622px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button13HEV {
+  	position: absolute;
+  	top: 1590px;
+  	left: 613px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.button15HEV {
+  	position: absolute;
+  	top: 1590px;
+  	left: 1108px;
+  	border-radius: 8px;
+  	background-color: #7789e2;
+  	width: 138px;
+  	height: 62px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	flex-shrink: 0;
+  	text-align: left;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+
+.frameChildHEV,
+.frameItemHEV,
+.frameInnerHEV,
+.frameIconHEV,
+.frameChild2HEV,
+.frameChild3HEV,
+.frameChild5HEV,
+.frameChild6HEV,
+.frameChild7HEV {
+  border: 4px solid #7789e2;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(119, 137, 226, 0.3);
+}
+

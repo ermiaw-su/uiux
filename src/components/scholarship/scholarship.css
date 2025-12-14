@@ -1,0 +1,444 @@
+.scholarshipFacilitiesParent {
+  	width: 100%;
+  	height: 1139px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: center;
+  	font-size: 64px;
+  	color: #000;
+  	font-family: Inter;
+}
+.scholarshipFacilities {
+  	position: absolute;
+  	top: 67px;
+  	left: 29px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 844px;
+  	height: 30px;
+}
+.frameParentSH {
+  	position: absolute;
+  	top: 180px;
+  	left: 34px;
+  	width: 1366px;
+  	height: 959px;
+  	overflow: hidden;
+  	text-align: left;
+  	font-size: 30px;
+  	color: #fff;
+}
+.scholarshipParent {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	border-radius: 50px;
+  	background-color: #1d2f7c;
+  	border: 1px solid #000;
+  	box-sizing: border-box;
+  	width: 669px;
+  	height: 959px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.scholarship {
+  	position: absolute;
+  	top: 150px;
+  	left: 93px;
+  	font-size: 48px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	text-align: center;
+  	align-items: center;
+  	justify-content: center;
+  	width: 483px;
+  	height: 140px;
+  	flex-shrink: 0;
+}
+.lineSH {
+  	position: absolute;
+  	top: 282px;
+  	left: 24px;
+  	background-color: #0078b9;
+  	width: 622px;
+  	height: 3px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.line2SH {
+  	position: absolute;
+  	top: 483px;
+  	left: 24px;
+  	background-color: #0078b9;
+  	width: 622px;
+  	height: 3px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.line3SH {
+  	position: absolute;
+  	top: 679px;
+  	left: 24px;
+  	background-color: #0078b9;
+  	width: 622px;
+  	height: 3px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.howToGet {
+  	position: absolute;
+  	top: 324px;
+  	left: 140px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 385px;
+  	height: 125px;
+  	flex-shrink: 0;
+}
+.academicScholarship {
+  	position: absolute;
+  	top: 518px;
+  	left: 140px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 385px;
+  	height: 125px;
+  	flex-shrink: 0;
+}
+.nonAcademicScholarship {
+  	position: absolute;
+  	top: 716px;
+  	left: 140px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 386px;
+  	height: 125px;
+  	flex-shrink: 0;
+}
+.nonAcademicScholarshipTxtContainer {
+  	width: 100%;
+}
+.scholarship2 {
+  	font-size: 24px;
+}
+.themeButtonSH {
+  	position: absolute;
+  	top: 370px;
+  	left: 514px;
+  	border-radius: 8px;
+  	background: linear-gradient(180deg, #1e3180, #029df1);
+  	border: 1px solid rgba(59, 56, 62, 0.08);
+  	box-sizing: border-box;
+  	width: 85px;
+  	height: 33px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	flex-shrink: 0;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.buttonSH {
+  	position: relative;
+  	line-height: 100%;
+  	flex-shrink: 0;
+}
+.themeButton2SH {
+  	position: absolute;
+  	top: 564px;
+  	left: 514px;
+  	border-radius: 8px;
+  	background: linear-gradient(180deg, #1e3180, #029df1);
+  	border: 1px solid rgba(59, 56, 62, 0.08);
+  	box-sizing: border-box;
+  	width: 85px;
+  	height: 33px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	flex-shrink: 0;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.themeButton3SH {
+  	position: absolute;
+  	top: 762px;
+  	left: 514px;
+  	border-radius: 8px;
+  	background: linear-gradient(180deg, #1e3180, #029df1);
+  	border: 1px solid rgba(59, 56, 62, 0.08);
+  	box-sizing: border-box;
+  	width: 85px;
+  	height: 33px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	flex-shrink: 0;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.rown31 {
+  	position: absolute;
+  	top: 560px;
+  	left: 54px;
+  	width: 66px;
+  	height: 42px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.rown44 {
+  	position: absolute;
+  	top: 744px;
+  	left: 61px;
+  	width: 52px;
+  	height: 55px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.viewMoreSH {
+  	position: absolute;
+  	top: 851px;
+  	left: 142px;
+  	font-size: 24px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	text-align: center;
+  	align-items: center;
+  	justify-content: center;
+  	width: 385px;
+  	height: 125px;
+  	flex-shrink: 0;
+}
+.rown1Icon {
+  	position: absolute;
+  	top: 50px;
+  	left: 251px;
+  	width: 168px;
+  	height: 121px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.rown12 {
+  	position: absolute;
+  	top: 355px;
+  	left: 67px;
+  	width: 41px;
+  	height: 64px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.surroundingsParent {
+  	position: absolute;
+  	top: 0px;
+  	left: 696px;
+  	border-radius: 50px;
+  	background-color: #029df1;
+  	border: 1px solid #4a4a4a;
+  	box-sizing: border-box;
+  	width: 669px;
+  	height: 965px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.surroundings {
+  	position: absolute;
+  	top: 159px;
+  	left: 93px;
+  	font-size: 48px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	text-align: center;
+  	align-items: center;
+  	justify-content: center;
+  	width: 483px;
+  	height: 140px;
+  	flex-shrink: 0;
+}
+.line4SH {
+  	position: absolute;
+  	top: 283px;
+  	left: 24px;
+  	background-color: #fff;
+  	width: 622px;
+  	height: 3px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.line5SH {
+  	position: absolute;
+  	top: 483px;
+  	left: 24px;
+  	background-color: #fff;
+  	width: 622px;
+  	height: 3px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.line6SH {
+  	position: absolute;
+  	top: 680px;
+  	left: 24px;
+  	background-color: #fff;
+  	width: 622px;
+  	height: 3px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+}
+.rown54 {
+  	position: absolute;
+  	top: 349px;
+  	left: 53px;
+  	width: 79px;
+  	height: 72px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.rown72 {
+  	position: absolute;
+  	top: 555px;
+  	left: 53px;
+  	width: 79px;
+  	height: 55px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.rown82 {
+  	position: absolute;
+  	top: 745px;
+  	left: 53px;
+  	width: 79px;
+  	height: 75px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.varietyFoodAnd {
+  	position: absolute;
+  	top: 322px;
+  	left: 170px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 385px;
+  	height: 125px;
+  	flex-shrink: 0;
+}
+.apartmentAndHouses {
+  	position: absolute;
+  	top: 520px;
+  	left: 170px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 385px;
+  	height: 125px;
+  	flex-shrink: 0;
+}
+.easyAccess {
+  	position: absolute;
+  	top: 710px;
+  	left: 170px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 385px;
+  	height: 125px;
+  	flex-shrink: 0;
+}
+.themeButton4SH {
+  	position: absolute;
+  	top: 368px;
+  	left: 527px;
+  	border-radius: 8px;
+  	background: linear-gradient(180deg, #1e3180, #0370ab);
+  	border: 1px solid rgba(59, 56, 62, 0.08);
+  	box-sizing: border-box;
+  	width: 85px;
+  	height: 33px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	flex-shrink: 0;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.themeButton5SH {
+  	position: absolute;
+  	top: 566px;
+  	left: 527px;
+  	border-radius: 8px;
+  	background: linear-gradient(180deg, #1e3180, #0370ab);
+  	border: 1px solid rgba(59, 56, 62, 0.08);
+  	box-sizing: border-box;
+  	width: 85px;
+  	height: 33px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	flex-shrink: 0;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.themeButton6SH {
+  	position: absolute;
+  	top: 756px;
+  	left: 527px;
+  	border-radius: 8px;
+  	background: linear-gradient(180deg, #1e3180, #0370ab);
+  	border: 1px solid rgba(59, 56, 62, 0.08);
+  	box-sizing: border-box;
+  	width: 85px;
+  	height: 33px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	flex-shrink: 0;
+  	font-size: 16px;
+  	color: #f5f5f5;
+}
+.rown11 {
+  	position: absolute;
+  	top: 35px;
+  	left: 955px;
+  	width: 142px;
+  	height: 140px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+
+.themeButtonSH,
+.themeButton2SH,
+.themeButton3SH,
+.themeButton4SH,
+.themeButton5SH,
+.themeButton6SH {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}

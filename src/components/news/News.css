@@ -1,0 +1,109 @@
+.latestNewsParentNews {
+  width: 100%;
+  height: 1150px;
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+  font-size: 64px;
+  color: #000;
+  font-family: Inter;
+}
+
+.latestNewsNews {
+  position: absolute;
+  top: 71px;
+  left: 37px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  width: 706px;
+  height: 30px;
+}
+
+.frameParentNews {
+  position: absolute;
+  top: 177px;
+  left: 37px;
+  width: 1364px;
+  height: 950px;
+  overflow: hidden;
+  font-size: 22px;
+  color: #192f7e;
+  font-family: "Istok Web";
+}
+
+/* ================= CARD BASE ================= */
+.badanSiberDanSandiNegaraParentNews,
+.image78ParentNews,
+.lit2ParentNews,
+.sguAndStrategicPartnersDisParentNews,
+.sguDanGeraiLengkongLuncurkParentNews,
+.sguAndEndresshauserCollaboParentNews {
+  position: absolute;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #a3a3a3;
+  box-sizing: border-box;
+  width: 410px;
+  height: 451px;
+  overflow: hidden;
+}
+
+/* POSITIONS */
+.badanSiberDanSandiNegaraParentNews { top: 0; left: 14px; }
+.image78ParentNews { top: 0; left: 477px; }
+.lit2ParentNews { top: 0; left: 940px; }
+
+.sguAndStrategicPartnersDisParentNews { top: 499px; left: 14px; }
+.sguDanGeraiLengkongLuncurkParentNews { top: 499px; left: 477px; }
+.sguAndEndresshauserCollaboParentNews { top: 499px; left: 940px; }
+
+/* ================= IMAGES ================= */
+.image80IconNews {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 410px;
+  height: 231px;
+  object-fit: cover;
+}
+
+.image78IconNews {
+  position: absolute;
+  top: 0;
+  left: -2px;
+  width: 414px;
+  height: 231px;
+  object-fit: cover;
+}
+
+.image81IconNews {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 411px;
+  height: 231px;
+  object-fit: cover;
+}
+
+/* ================= TEXT ================= */
+.badanSiberDanNews,
+.rootcon19HackingNews,
+.swissGermanUniversityNews,
+.sguDanGeraiNews,
+.sguAndEndresshauserNews {
+  position: absolute;
+  left: 36px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  width: 338px;
+}
+
+.badanSiberDanNews { top: 275px; }
+.rootcon19HackingNews { top: 262px; }
+.swissGermanUniversityNews { top: 259px; }
+.sguDanGeraiNews { top: 261px; }
+.sguAndEndresshauserNews { top: 262px; }

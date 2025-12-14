@@ -1,0 +1,115 @@
+.prospectiveCareerParent {
+  	width: 100%;
+  	height: 421px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: left;
+  	font-size: 64px;
+  	color: #000;
+  	font-family: Inter;
+}
+.prospectiveCareer {
+  	position: absolute;
+  	top: 35px;
+  	left: 35px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 706px;
+  	height: 30px;
+}
+.frameParentIE {
+  	position: absolute;
+  	top: 141px;
+  	left: 0px;
+  	width: 1437px;
+  	height: 244px;
+  	overflow: hidden;
+  	font-size: 32px;
+  	color: #fff;
+}
+.securityConsultantIncidentRWrapper {
+  	position: absolute;
+  	top: 0px;
+  	left: 506px;
+  	background-color: #1d2f7c;
+  	width: 426px;
+  	height: 244px;
+  	overflow: hidden;
+}
+.securityConsultantIncidentContainer {
+  	position: absolute;
+  	top: 74px;
+  	left: 37px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 352px;
+  	height: 95px;
+}
+.securityConsultantIncidentR {
+  	margin: 0;
+  	font-family: inherit;
+  	font-size: inherit;
+  	padding-left: 43px;
+}
+.securityConsultant {
+  	margin-bottom: 0px;
+}
+.securityEngineerThreatIntelWrapper {
+  	position: absolute;
+  	top: 0px;
+  	left: 975px;
+  	background-color: #029df1;
+  	width: 426px;
+  	height: 244px;
+  	overflow: hidden;
+  	font-size: 35px;
+}
+.securityEngineerThreatContainer {
+  	position: absolute;
+  	top: 74px;
+  	left: 13px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 400px;
+  	height: 95px;
+}
+.securityEngineerThreatIntel {
+  	margin: 0;
+  	font-family: inherit;
+  	font-size: inherit;
+  	padding-left: 47px;
+}
+.IEAnalystEthicalHackerWrapper {
+  	position: absolute;
+  	top: 0px;
+  	left: 37px;
+  	background-color: #029df1;
+  	width: 426px;
+  	height: 244px;
+  	overflow: hidden;
+  	font-size: 40px;
+}
+.IEAnalystEthicalContainer {
+  	position: absolute;
+  	top: 74px;
+  	left: 47px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 332px;
+  	height: 95px;
+}
+.IEAnalystEthicalHacker {
+  	margin: 0;
+  	font-family: inherit;
+  	font-size: inherit;
+  	padding-left: 53px;
+}
+

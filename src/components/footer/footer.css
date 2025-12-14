@@ -1,0 +1,220 @@
+.rown101Parent {
+  	width: 100%;
+  	height: 304px;
+  	position: relative;
+  	background-color: #393939;
+  	overflow: hidden;
+  	text-align: left;
+  	font-size: 20px;
+  	color: #fff;
+  	font-family: Inter;
+}
+.rown101 {
+  	position: absolute;
+  	top: 32px;
+  	left: 37px;
+  	width: 228px;
+  	height: 83px;
+  	object-fit: cover;
+}
+.homePage {
+  	position: absolute;
+  	top: 32px;
+  	left: 344px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.theProminenceTower {
+  	position: absolute;
+  	top: 83px;
+  	left: 668px;
+  	font-size: 16px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.div {
+  	position: absolute;
+  	top: 164px;
+  	left: 675px;
+  	font-size: 16px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.admissionsguacid {
+  	position: absolute;
+  	top: 222px;
+  	left: 675px;
+  	font-size: 16px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.location {
+  	position: absolute;
+  	top: 32px;
+  	left: 640px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.followUsOn {
+  	position: absolute;
+  	top: 32px;
+  	left: 964px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.socialMedia {
+  	position: absolute;
+  	top: 59px;
+  	left: 964px;
+  	font-size: 32px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.contact {
+  	position: absolute;
+  	top: 134px;
+  	left: 640px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.academicCalendar {
+  	position: absolute;
+  	top: 74px;
+  	left: 344px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.careersAtSgu {
+  	position: absolute;
+  	top: 116px;
+  	left: 344px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.almamaterInformation {
+  	position: absolute;
+  	top: 158px;
+  	left: 344px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.scholarshipFT {
+  	position: absolute;
+  	top: 200px;
+  	left: 344px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 245px;
+  	height: 30px;
+}
+.rown121 {
+  	position: absolute;
+  	top: 169px;
+  	left: 639px;
+  	width: 29px;
+  	height: 27px;
+  	object-fit: cover;
+}
+.rown141 {
+  	position: absolute;
+  	top: 113px;
+  	left: 964px;
+  	width: 38px;
+  	height: 37px;
+  	object-fit: cover;
+}
+.rown151 {
+  	position: absolute;
+  	top: 113px;
+  	left: 1023px;
+  	width: 17px;
+  	height: 37px;
+  	object-fit: cover;
+}
+.rown171 {
+  	position: absolute;
+  	top: 113px;
+  	left: 1119px;
+  	width: 53px;
+  	height: 37px;
+  	object-fit: cover;
+}
+.rown181 {
+  	position: absolute;
+  	top: 113px;
+  	left: 1197px;
+  	width: 37px;
+  	height: 37px;
+  	object-fit: cover;
+}
+.rown161 {
+  	position: absolute;
+  	top: 113px;
+  	left: 1062px;
+  	width: 36px;
+  	height: 37px;
+  	object-fit: cover;
+}
+
+.rown141,
+.rown151,
+.rown161,
+.rown171,
+.rown181 {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.rown141:hover,
+.rown151:hover,
+.rown161:hover,
+.rown171:hover,
+.rown181:hover {
+  transform: scale(1.1);
+}

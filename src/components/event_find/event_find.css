@@ -1,0 +1,249 @@
+.findTheEventParent {
+  	width: 100%;
+  	height: 363px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: left;
+  	font-size: 64px;
+  	color: #000;
+  	font-family: Inter;
+}
+.findTheEvent {
+  	position: absolute;
+  	top: 47px;
+  	left: 35px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 706px;
+  	height: 30px;
+}
+.categoryParentEvent {
+  	position: absolute;
+  	top: 153px;
+  	left: 37px;
+  	border-radius: 30px;
+  	border: 1px solid #797979;
+  	box-sizing: border-box;
+  	width: 1364px;
+  	height: 163px;
+  	overflow: hidden;
+  	font-size: 16px;
+  	color: #5c5c5c;
+}
+.categoryEvent {
+  	position: absolute;
+  	top: 42px;
+  	left: 46px;
+  	line-height: 100%;
+}
+.dateEvent {
+  	position: absolute;
+  	top: 42px;
+  	left: 386px;
+  	line-height: 100%;
+}
+.searchByTitleEvent {
+  	position: absolute;
+  	top: 34px;
+  	left: 723px;
+  	line-height: 100%;
+}
+.menuEvent {
+  	position: absolute;
+  	top: 73px;
+  	left: 46px;
+  	box-shadow: 0px 4px 8px 3px rgba(0, 0, 0, 0.15), 0px 1px 3px rgba(0, 0, 0, 0.3);
+  	border-radius: 16px;
+  	background-color: #f7f2fa;
+  	width: 310px;
+  	height: 55px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: flex-start;
+  	font-size: 14px;
+  	color: #1d1b20;
+  	font-family: Roboto;
+}
+.list1Event {
+  	flex: 1;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	padding: 2px 0px;
+}
+.menuItem01FirstEvent {
+  	align-self: stretch;
+  	background-color: #f7f2fa;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: center;
+  	padding: 2px 4px;
+  	box-sizing: border-box;
+  	min-width: 48px;
+}
+.contentEvent {
+  	align-self: stretch;
+  	border-radius: 4px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	justify-content: center;
+}
+.stateLayerEvent {
+  	width: 100%;
+  	height: 44px;
+  	border-radius: 4px;
+  	display: flex;
+  	align-items: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	gap: 8px;
+  	min-width: 48px;
+  	max-width: 100%;
+}
+.leadingElementEvent {
+  	display: flex;
+  	align-items: center;
+}
+.iconEvent {
+  	height: 20px;
+  	width: 20px;
+  	position: relative;
+}
+.content2Event {
+  	flex: 1;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: center;
+}
+.labelEvent {
+  	align-self: stretch;
+  	height: 20px;
+  	position: relative;
+  	letter-spacing: 0.1px;
+  	line-height: 20px;
+  	font-weight: 500;
+  	display: flex;
+  	align-items: center;
+  	overflow: hidden;
+  	text-overflow: ellipsis;
+  	white-space: nowrap;
+  	flex-shrink: 0;
+}
+.trailingElementEvent {
+  	display: flex;
+  	align-items: center;
+  	justify-content: flex-end;
+}
+.menu2Event {
+  	position: absolute;
+  	top: 73px;
+  	left: 382px;
+  	box-shadow: 0px 4px 8px 3px rgba(0, 0, 0, 0.15), 0px 1px 3px rgba(0, 0, 0, 0.3);
+  	border-radius: 16px;
+  	background-color: #f7f2fa;
+  	width: 310px;
+  	height: 55px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: flex-start;
+  	font-size: 14px;
+  	color: #1d1b20;
+  	font-family: Roboto;
+}
+.searchBarEvent {
+  	position: absolute;
+  	top: 73px;
+  	left: 719px;
+  	border-radius: 28px;
+  	background-color: #ece6f0;
+  	width: 360px;
+  	height: 56px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	max-width: 720px;
+  	color: #49454f;
+  	font-family: Roboto;
+}
+.stateLayer3Event {
+  	align-self: stretch;
+  	flex: 1;
+  	display: flex;
+  	align-items: center;
+  	padding: 4px;
+  	position: relative;
+  	isolation: isolate;
+}
+.leadingIconEvent {
+  	height: 48px;
+  	width: 48px;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	z-index: 0;
+}
+.content5Event {
+  	align-self: stretch;
+  	flex: 1;
+  	display: flex;
+  	align-items: center;
+  	padding: 0px 20px;
+  	z-index: 1;
+  	margin-left: -16px;
+  	position: relative;
+}
+.supportingTextEvent {
+  	position: relative;
+  	letter-spacing: 0.5px;
+  	line-height: 24px;
+}
+.trailingElementsEvent {
+  	margin: 0 !important;
+  	position: absolute;
+  	top: calc(50% - 24px);
+  	right: 4px;
+  	display: flex;
+  	align-items: center;
+  	justify-content: flex-end;
+  	z-index: 2;
+}
+.stTrailingIconEvent {
+  	height: 48px;
+  	width: 48px;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+}
+.contentIconEvent {
+  	height: 40px;
+  	width: 40px;
+  	border-radius: 100px;
+}
+.buttonEvent {
+  	position: absolute;
+  	top: 73px;
+  	left: 1106px;
+  	border-radius: 8px;
+  	background-color: #029df1;
+  	width: 197px;
+  	height: 56px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 12px;
+  	box-sizing: border-box;
+  	font-size: 24px;
+  	color: #f5f5f5;
+}
+.button2Event {
+  	position: relative;
+  	line-height: 100%;
+}
+

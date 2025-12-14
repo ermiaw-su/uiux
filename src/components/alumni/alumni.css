@@ -1,0 +1,182 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap");
+
+/* RESET */
+body {
+  margin: 0;
+  line-height: normal;
+  font-family: Inter, sans-serif;
+}
+
+/* ===============================
+   ALUMNI TESTIMONY SECTION
+================================ */
+
+.alumniTestimonyParent {
+  width: 100%;
+  height: 934px;
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+  font-size: 64px;
+  color: #000;
+}
+
+.alumniTestimony {
+  position: absolute;
+  top: 63px;
+  left: 42px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  width: 693px;
+  height: 30px;
+}
+
+/* ===============================
+   BLUE BACKGROUND
+================================ */
+
+.frameParentNI {
+  position: absolute;
+  top: 165px;
+  left: 0;
+  width: 100%;
+  height: 769px;
+  background-color: #029df1;
+  text-align: center;
+  font-size: 16px;
+  color: #8d8d8d;
+}
+
+/* ===============================
+   CARD STYLE
+================================ */
+
+.khayliloAdimasPutraSurosoParent,
+.troyAlexiusParent,
+.aureliusDonovanParent {
+  position: absolute;
+  top: 144px;
+  width: 357px;
+  height: 482px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #213688;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Card positions */
+.khayliloAdimasPutraSurosoParent {
+  left: 90px;
+}
+
+.troyAlexiusParent {
+  left: 541px;
+}
+
+.aureliusDonovanParent {
+  left: 992px;
+}
+
+/* ===============================
+   TEXT
+================================ */
+
+.khayliloAdimasPutra,
+.aureliusDonovan {
+  position: absolute;
+  top: 168px;
+  width: 100%;
+  font-size: 24px;
+  color: #6b6b6b;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uiDesignerAt,
+.dataScientistAt {
+  position: absolute;
+  top: 198px;
+  width: 100%;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theBestUniversity {
+  position: absolute;
+  top: 291px;
+  width: 100%;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===============================
+   IMAGES
+================================ */
+
+.untitledDesign1,
+.untitledDesign11,
+.untitledDesign21 {
+  position: absolute;
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 134px;
+  height: 134px;
+  object-fit: cover;
+}
+
+/* ===============================
+   BUTTON
+================================ */
+
+.buttonNI,
+.button3NI {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Roboto, sans-serif;
+}
+
+.contentNI {
+  border-radius: 100px;
+  background-color: #6750a4;
+  overflow: hidden;
+}
+
+.stateLayerNI {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  gap: 8px;
+}
+
+.iconNI {
+  width: 20px;
+  height: 20px;
+}
+
+.labelNI {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}

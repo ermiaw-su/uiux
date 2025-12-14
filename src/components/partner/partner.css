@@ -1,0 +1,248 @@
+.lineParentPT {
+  	width: 100%;
+  	height: 1542px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: center;
+  	font-size: 24px;
+  	color: #6b6b6b;
+  	font-family: Inter;
+}
+.linePT {
+  	position: absolute;
+  	top: 1107px;
+  	left: 42px;
+  	background-color: #9f9f9f;
+  	width: 1321px;
+  	height: 3px;
+  	overflow: hidden;
+}
+.image40Icon {
+  	position: absolute;
+  	top: 1234px;
+  	left: 1109px;
+  	width: 185px;
+  	height: 47px;
+  	object-fit: cover;
+}
+.image41Icon {
+  	position: absolute;
+  	top: 1239px;
+  	left: 537px;
+  	width: 333px;
+  	height: 42px;
+  	object-fit: cover;
+}
+.image42Icon {
+  	position: absolute;
+  	top: 1368px;
+  	left: 1147px;
+  	width: 216px;
+  	height: 52px;
+  	object-fit: cover;
+}
+.image43Icon {
+  	position: absolute;
+  	top: 1379px;
+  	left: 81px;
+  	width: 217px;
+  	height: 52px;
+  	object-fit: cover;
+}
+.ourPartnership {
+  margin-left: 30px;
+  	position: absolute;
+  	top: 69px;
+  	left: 13px;
+  	font-size: 64px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #000;
+  	text-align: left;
+  	align-items: center;
+  	width: 706px;
+  	height: 30px;
+}
+.discoverSwissGerman {
+  margin-left: -70px;
+  	position: absolute;
+  	top: 124px;
+  	left: 13px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 1210px;
+  	height: 30px;
+}
+.frameChildPT {
+  	position: absolute;
+  	top: 171px;
+  	left: 36px;
+  	border-radius: 50px;
+  	background-color: #fff;
+  	border: 1px solid #929292;
+  	box-sizing: border-box;
+  	width: 1364px;
+  	height: 1371px;
+}
+.image56Icon {
+  	position: absolute;
+  	top: 1231px;
+  	left: 552px;
+  	width: 313.4px;
+  	height: 56px;
+  	object-fit: cover;
+}
+.image57Icon {
+  	position: absolute;
+  	top: 1230px;
+  	left: 1104px;
+  	width: 255px;
+  	height: 57px;
+  	object-fit: cover;
+}
+.line2PT {
+  	position: absolute;
+  	top: 1064px;
+  	left: 56px;
+  	background-color: #b5b5b5;
+  	width: 1321px;
+  	height: 3px;
+  	overflow: hidden;
+}
+.rown43 {
+  	position: absolute;
+  	top: 230px;
+  	left: 530px;
+  	width: 329px;
+  	height: 104px;
+  	object-fit: cover;
+}
+.image44Icon {
+  	position: absolute;
+  	top: 231px;
+  	left: 74px;
+  	width: 407px;
+  	height: 100px;
+  	object-fit: cover;
+}
+.image45Icon {
+  	position: absolute;
+  	top: 235px;
+  	left: 907px;
+  	width: 400px;
+  	height: 96px;
+  	object-fit: cover;
+}
+.rown53 {
+  	position: absolute;
+  	top: 450px;
+  	left: 127px;
+  	width: 302px;
+  	height: 170px;
+  	object-fit: cover;
+}
+.image46Icon {
+  	position: absolute;
+  	top: 489px;
+  	left: 953px;
+  	width: 284px;
+  	height: 93px;
+  	object-fit: cover;
+}
+.image47Icon {
+  	position: absolute;
+  	top: 506px;
+  	left: 530px;
+  	width: 329px;
+  	height: 90px;
+  	object-fit: cover;
+}
+.image48Icon {
+  	position: absolute;
+  	top: 767px;
+  	left: 167px;
+  	width: 221px;
+  	height: 221px;
+  	object-fit: cover;
+}
+.corporateAndGovernment {
+  	position: absolute;
+  	top: 1143px;
+  	left: 494px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 420px;
+  	height: 30px;
+}
+.image49Icon {
+  	position: absolute;
+  	top: 1229px;
+  	left: 74px;
+  	width: 218px;
+  	height: 66px;
+  	object-fit: cover;
+}
+.image50Icon {
+  	position: absolute;
+  	top: 1229px;
+  	left: 327px;
+  	width: 167px;
+  	height: 66px;
+  	object-fit: cover;
+}
+.image51Icon {
+  	position: absolute;
+  	top: 1229px;
+  	left: 914px;
+  	width: 147px;
+  	height: 66px;
+  	object-fit: cover;
+}
+.image52Icon {
+  	position: absolute;
+  	top: 1351px;
+  	left: 338px;
+  	width: 312px;
+  	height: 90px;
+  	object-fit: cover;
+}
+.image53Icon {
+  	position: absolute;
+  	top: 1356px;
+  	left: 685px;
+  	width: 241px;
+  	height: 80px;
+  	object-fit: cover;
+}
+.image54Icon {
+  	position: absolute;
+  	top: 1356px;
+  	left: 937px;
+  	width: 182px;
+  	height: 71px;
+  	object-fit: cover;
+}
+.image55Icon {
+  	position: absolute;
+  	top: 1368px;
+  	left: 94px;
+  	width: 217px;
+  	height: 52px;
+  	object-fit: cover;
+}
+.image58Icon {
+  	position: absolute;
+  	top: 1340px;
+  	left: 1167px;
+  	width: 103px;
+  	height: 103px;
+  	object-fit: cover;
+}
+

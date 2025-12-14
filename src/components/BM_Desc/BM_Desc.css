@@ -1,0 +1,47 @@
+.programDescriptionParent {
+  	width: 100%;
+  	height: 819px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: left;
+  	font-size: 64px;
+  	color: #000;
+  	font-family: Inter;
+}
+.programDescription {
+  	position: absolute;
+  	top: 47px;
+  	left: 35px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	width: 706px;
+  	height: 30px;
+}
+.frameChildBM {
+  position: absolute;
+  top: 148px;
+  left: 37px;
+  width: 1364px;
+  height: 624px;
+  border-radius: 50px;
+  background-color: #fff;     /* WAJIB agar kelihatan */
+  border: 1px solid #8d8d8d;     /* opsional tapi membantu */
+  overflow: hidden;
+}
+.aBMsecurityMajor {
+  	position: absolute;
+  	top: 432px;
+  	left: 73px;
+  	font-size: 35px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	color: #8d8d8d;
+  	text-align: justify;
+  	align-items: center;
+  	width: 1292px;
+  	height: 28px;
+}
+

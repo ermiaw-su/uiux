@@ -1,0 +1,158 @@
+/* ================= PARENT ================= */
+.restaurantParentRT {
+  margin-bottom: 30px;
+  width: 100%;
+  min-height: 1355px; /* ⬅️ ganti height */
+  position: relative;
+  overflow: visible; /* ⬅️ PENTING */
+  text-align: left;
+  font-size: 64px;
+  color: #000;
+  font-family: Inter;
+}
+
+.restaurantRT {
+  position: absolute;
+  top: 94px;
+  left: 36px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+}
+
+/* ================= FRAME ================= */
+.frameParentRT {
+  position: absolute;
+  top: 200px;
+  left: 36px;
+  width: 1364px;
+  min-height: 1155px; /* ⬅️ ganti height */
+  overflow: visible;  /* ⬅️ PENTING */
+  font-size: 20px;
+  color: #32499c;
+}
+
+/* ================= CARD BASE ================= */
+.image77ParentRT,
+.image77GroupRT,
+.image77ContainerRT,
+.image82ParentRT,
+.image84ParentRT,
+.image87ParentRT {
+  position: absolute;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid #a3a3a3;
+  width: 410px;
+  height: 554px;
+  overflow: hidden; /* ⬅️ hanya card yang hidden */
+}
+
+/* ================= POSITIONS ================= */
+.image77ParentRT { top: 0; left: 14px; }
+.image77ContainerRT { top: 0; left: 477px; }
+.image82ParentRT { top: 0; left: 940px; }
+
+.image77GroupRT { top: 601px; left: 14px; }
+.image84ParentRT { top: 601px; left: 477px; }
+.image87ParentRT { top: 601px; left: 940px; }
+
+/* ================= IMAGES ================= */
+.image77IconRT,
+.image83IconRT,
+.image77Icon2RT,
+.image82IconRT,
+.image84IconRT,
+.image87IconRT {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 410px;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* ================= ICONS ================= */
+.locationIconRT {
+  position: absolute;
+  top: 360px;
+  left: 26px;
+  width: 25px;
+}
+
+.moneyIconRT {
+  position: absolute;
+  top: 431px;
+  left: 22px;
+  width: 33px;
+}
+
+/* ================= TEXT ================= */
+.rp20kRT,
+.rp30kRT,
+.jlAlamUtamaRT,
+.jlJalurSuteraRT,
+.jlNeanSabaRT,
+.jlAlamSuteraRT {
+  position: absolute;
+  left: 84px;
+  font-weight: 600;
+}
+
+.jlAlamUtamaRT,
+.jlJalurSuteraRT,
+.jlNeanSabaRT,
+.jlAlamSuteraRT {
+  top: 365px;
+}
+
+.rp20kRT,
+.rp30kRT {
+  top: 430px;
+}
+
+/* ================= TITLE BAR ================= */
+.pasarDelapanWrapperRT {
+  position: absolute;
+  top: 259px;
+  left: 0;
+  width: 100%;
+  height: 81px;
+  background-color: #d7e0ff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pasarDelapanRT {
+  width: 100%;
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* ================= BUTTON ================= */
+.contentRT {
+  position: absolute;
+  top: 490px;
+  left: 50%;
+  transform: translateX(-50%); /* ⬅️ center button */
+  border-radius: 100px;
+  background-color: #32499c;
+  color: #fff;
+  font-size: 14px;
+  font-family: Roboto;
+}
+
+.stateLayerRT {
+  padding: 10px 16px;
+}
+
+.labelRT {
+  font-weight: 500;
+}
+
+/* Hilangkan underline & warna default link */
+.contentRT {
+  text-decoration: none;
+}

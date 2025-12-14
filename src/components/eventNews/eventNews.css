@@ -1,0 +1,299 @@
+/* ===============================
+   GOOGLE FONTS
+================================ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Istok+Web:ital,wght@0,700&display=swap');
+
+/* ===============================
+   GLOBAL RESET
+================================ */
+body {
+  margin: 0;
+  line-height: normal;
+  font-family: Inter, sans-serif;
+}
+
+/* ===============================
+   FRAME 75 – EVENT & NEWS
+================================ */
+.eventNewsParentEN {
+  width: 100%;
+  height: 1105px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-size: 64px;
+  color: #000;
+}
+
+.eventNewsEN {
+  position: absolute;
+  top: 39px;
+  left: 29px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 401px;
+  height: 30px;
+}
+
+.frameParentEN {
+  position: absolute;
+  top: 146px;
+  left: 34px;
+  width: 1367px;
+  height: 959px;
+  overflow: hidden;
+  text-align: left;
+  font-size: 16px;
+  color: #fff;
+}
+
+/* ---------- EVENT SECTION ---------- */
+.eventParentEN {
+  position: absolute;
+  top: 0;
+  left: 2px;
+  width: 669px;
+  height: 959px;
+  border-radius: 50px;
+  background-color: #029df1;
+  border: 1px solid #029df1;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.eventEN {
+  position: absolute;
+  top: 150px;
+  left: 93px;
+  font-size: 48px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 483px;
+  height: 140px;
+}
+
+.lineEN,
+.line2EN,
+.line3EN {
+  position: absolute;
+  left: 24px;
+  width: 622px;
+  height: 3px;
+  background-color: #0078b9;
+}
+
+.lineEN { top: 282px; }
+.line2EN { top: 483px; }
+.line3EN { top: 679px; }
+
+/* Date Cards */
+.frameChildEN,
+.dec2025WrapperEN,
+.dec2025ContainerEN {
+  position: absolute;
+  left: 24px;
+  width: 127px;
+  height: 127px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #1d2f7c, #3556e2 70.68%);
+  overflow: hidden;
+  text-align: center;
+}
+
+.frameChildEN { top: 323px; }
+.dec2025WrapperEN { top: 519px; }
+.dec2025ContainerEN { top: 715px; }
+
+.dec2025EN,
+.dec20253EN {
+  position: absolute;
+  top: 0;
+  left: 10px;
+  width: 107px;
+  height: 125px;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  font-size: 32px;
+}
+
+.dec2025TxtContainerEN {
+  width: 100%;
+}
+
+.spanEN {
+  font-size: 24px;
+}
+
+/* Event Titles */
+.seminarCyberSecurityEN,
+.sguInternalLeagueEN,
+.onicMeetEN {
+  position: absolute;
+  left: 164px;
+  width: 385px;
+  height: 125px;
+  font-size: 30px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+}
+
+.seminarCyberSecurityEN { top: 323px; }
+.sguInternalLeagueEN { top: 519px; }
+.onicMeetEN { top: 715px; }
+
+.viewMoreEN {
+  position: absolute;
+  top: 847px;
+  left: 164px;
+  width: 385px;
+  height: 125px;
+  font-size: 24px;
+  color: #004e78;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Save Buttons */
+.themeButtonEN,
+.themeButton3EN,
+.themeButton4EN {
+  position: absolute;
+  left: 542px;
+  width: 85px;
+  height: 33px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #1e3180, #0370ab);
+  border: 1px solid rgba(59, 56, 62, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f5f5f5;
+}
+
+.themeButtonEN { top: 370px; }
+.themeButton3EN { top: 566px; }
+.themeButton4EN { top: 762px; }
+
+.buttonEN {
+  line-height: 100%;
+}
+
+/* ---------- NEWS SECTION ---------- */
+.rown81ParentEN {
+  position: absolute;
+  top: 0;
+  left: 698px;
+  width: 669px;
+  height: 959px;
+  border-radius: 50px;
+  background-color: #1d2f7c;
+  border: 1px solid #4a4a4a;
+  overflow: hidden;
+  font-size: 30px;
+}
+
+.rown81EN {
+  position: absolute;
+  top: 38px;
+  left: 264px;
+  width: 141px;
+  height: 140px;
+  object-fit: cover;
+}
+
+.newsEN {
+  position: absolute;
+  top: 159px;
+  left: 93px;
+  width: 483px;
+  height: 140px;
+  font-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.line4EN,
+.line5EN,
+.line6EN {
+  position: absolute;
+  left: 24px;
+  width: 622px;
+  height: 3px;
+  background-color: #fff;
+}
+
+.line4EN { top: 283px; }
+.line5EN { top: 483px; }
+.line6EN { top: 680px; }
+
+.sguEstablishesCooperationEN,
+.rootcon19HackingEN,
+.sguContributesAtEN {
+  position: absolute;
+  left: 52px;
+  width: 622px;
+  height: 66px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+}
+
+.sguEstablishesCooperationEN { top: 333px; }
+.rootcon19HackingEN { top: 519px; font-family: 'Istok Web'; }
+.sguContributesAtEN { top: 717px; font-family: 'Istok Web'; }
+
+.november2025EN,
+.november20252EN,
+.november20253EN {
+  position: absolute;
+  left: 52px;
+  width: 622px;
+  height: 23px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.november2025EN { top: 417px; }
+.november20252EN { top: 598px; }
+.november20253EN { top: 796px; }
+
+.viewMore2EN {
+  position: absolute;
+  top: 851px;
+  left: 142px;
+  width: 385px;
+  height: 125px;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.rown71EN {
+  position: absolute;
+  top: 50px;
+  left: 278px;
+  width: 117px;
+  height: 120px;
+  object-fit: cover;
+}

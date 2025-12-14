@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,700&display=swap');
+
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+.greetingFromOurRectorParent {
+  width: 100%;
+  height: 751px;
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+  font-size: 64px;
+  color: #000;
+  font-family: Inter;
+}
+
+.greetingFromOur {
+  position: absolute;
+  top: 20px;
+  left: 52px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  width: 940px;
+  height: 30px;
+}
+
+.frameChildRector {
+  position: absolute;
+  top: 127px;
+  left: 35px;
+  width: 1364px;
+  height: 624px;
+  border-radius: 50px;
+  background-color: #fff;
+  border: 1px solid #929292;
+  box-sizing: border-box;
+}
+
+.rown91 {
+  position: absolute;
+  top: 244px;
+  left: 82px;
+  width: 409px;
+  height: 507px;
+  object-fit: cover;
+}
+
+.loremIpsumDolor {
+  position: absolute;
+  top: 439px;
+  left: 644px;
+  width: 606px;
+  height: 30px;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #8d8d8d;
+}

@@ -1,0 +1,114 @@
+.scholarshipParentSC {
+  	width: 100%;
+  	height: 651px;
+  	position: relative;
+  	overflow: hidden;
+  	text-align: left;
+  	font-size: 64px;
+  	color: #000;
+  	font-family: Inter;
+}
+.scholarshipSC {
+  	position: absolute;
+  	top: 35px;
+  	left: 538px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+}
+.frameParentSC {
+  	position: absolute;
+  	top: 165px;
+  	left: 35px;
+  	width: 1364px;
+  	height: 451px;
+  	overflow: hidden;
+  	text-align: center;
+  	font-size: 30px;
+  	color: #192f7e;
+  	font-family: 'Istok Web';
+}
+.scholarshipForAcademicAchieParent {
+  	position: absolute;
+  	top: 0px;
+  	left: 14px;
+  	border-radius: 20px;
+  	background-color: #fff;
+  	border: 1px solid #a3a3a3;
+  	box-sizing: border-box;
+  	width: 410px;
+  	height: 451px;
+  	overflow: hidden;
+}
+.scholarshipForAcademic {
+  	position: absolute;
+  	top: 328px;
+  	left: 36px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 338px;
+}
+.image80Icon {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	width: 410px;
+  	height: 278px;
+  	object-fit: cover;
+}
+.scholarshipForNonAcademicAParent {
+  	position: absolute;
+  	top: 0px;
+  	left: 477px;
+  	border-radius: 20px;
+  	background-color: #fff;
+  	border: 1px solid #a3a3a3;
+  	box-sizing: border-box;
+  	width: 410px;
+  	height: 451px;
+  	overflow: hidden;
+}
+.lit2ParentSC {
+  	position: absolute;
+  	top: 0px;
+  	left: 940px;
+  	border-radius: 20px;
+  	background-color: #fff;
+  	border: 1px solid #a3a3a3;
+  	box-sizing: border-box;
+  	width: 410px;
+  	height: 451px;
+  	overflow: hidden;
+}
+.lit2SC {
+  	position: absolute;
+  	top: 379px;
+  	left: 21px;
+  	width: 34px;
+  	height: 28px;
+  	flex-shrink: 0;
+}
+.image81Icon {
+  	position: absolute;
+  	top: 0px;
+  	left: -42px;
+  	width: 495px;
+  	height: 278px;
+  	object-fit: cover;
+  	flex-shrink: 0;
+}
+.scholarshipForSgu {
+  	position: absolute;
+  	top: 328px;
+  	left: 36px;
+  	letter-spacing: -0.02em;
+  	line-height: 120%;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	width: 338px;
+  	flex-shrink: 0;
+}
+
